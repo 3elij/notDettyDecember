@@ -1,4 +1,6 @@
 def upper_case(user_input):
-	user_input = input("Input a string").upper()
+	user_input = user_input.upper()
 	print(user_input)
+
+upper_case("hello")
 	
