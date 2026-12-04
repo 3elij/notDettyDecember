@@ -19,7 +19,7 @@ let number = 8
 userInput = Number(prompt("Input a number: "))
 while (userInput != number){
     if (userInput > number){
-        print("Too high")
+        console.log("Too high")
 	}
     else{
         console.log("Too low")

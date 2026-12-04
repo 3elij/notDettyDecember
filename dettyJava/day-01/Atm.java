@@ -1,7 +1,6 @@
 import java.util.Scanner;
 
 public class Atm {
-    // static so the static methods below can use them
     private static double balance = 1000;
     private static Scanner input = new Scanner(System.in);
 
@@ -19,7 +18,7 @@ public class Atm {
                     break;
                 case 0:
                     System.out.println("Goodbye");
-                    return;          // ends main, so the program stops
+                    return;          
                 default:
                     System.out.println("Invalid option");
             }

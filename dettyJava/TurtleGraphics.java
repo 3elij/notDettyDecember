@@ -13,6 +13,7 @@ public class TurtleGraphics{
 			
 			System.out.print("Input a command: ");
 			int user = input.nextInt();
+			int user2 = input.nextInt();
 			if (user == 9){
 				break;
 			}
@@ -21,6 +22,7 @@ public class TurtleGraphics{
 			}
 			if (user == 2){
 				penDown = true;
+				array[tRow][tCol] = 1;
 			}
 			if (user == 3){
 				direction++;
