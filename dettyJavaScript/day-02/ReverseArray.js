@@ -1,4 +1,4 @@
-function reverse_array(array){
+function reverseArray(array){
     let swap1 = 0
     let swap2 = 0
     let count = 0

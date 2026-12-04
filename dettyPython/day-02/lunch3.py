@@ -7,4 +7,7 @@ def removeDuplicateIn(array):
     return unique_array
 
 print(removeDuplicateIn([1,2,2,3,3,4,2,5]))
+
+
+
 			

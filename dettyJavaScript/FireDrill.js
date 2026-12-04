@@ -21,11 +21,13 @@ while (userInput != 22  ){
 		
 	}
 }
+
 console.log("Number      Stars");
 for (let i = 0; i <= counter-1; i++){
+	let stars = ""
 	console.log(numbers[i]+": ");
 	for (let j = 1; j <= numbers[i]; j++){
-		console.log("        *");
+		stars
 	}
 	console.log();
 }
